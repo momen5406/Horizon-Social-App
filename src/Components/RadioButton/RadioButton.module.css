@@ -1,0 +1,3 @@
+input:checked + span span {
+  background-image: linear-gradient(var(--color-primary-orange), var(--color-accent-gold));
+}

@@ -1,0 +1,42 @@
+{
+  "usesTypeScript": false,
+  "usesStyledComponents": false,
+  "usesCssModule": true,
+  "cssPreprocessor": "css",
+  "testLibrary": "None",
+  "component": {
+    "default": {
+      "path": "./src/Components",
+      "withStyle": true,
+      "withTest": false,
+      "withStory": false,
+      "withLazy": false,
+      "customTemplates": {
+        "component": "./src/Template/TemplateName.jsx",
+        "style": "./src/Template/TemplateName.module.css"
+      }
+    },
+      "pages": {
+        "path": "./src/Pages",
+        "withStyle": true,
+        "withTest": false,
+        "withStory": false,
+        "withLazy": false,
+        "customTemplates": {
+          "component": "./src/Template/TemplateName.jsx",
+          "style": "./src/Template/TemplateName.module.css"
+        }
+      },
+      "layout": {
+        "path": "./src/Layout",
+        "withStyle": true,
+        "withTest": false,
+        "withStory": false,
+        "withLazy": false,
+        "customTemplates": {
+          "component": "./src/Template/TemplateName.jsx",
+          "style": "./src/Template/TemplateName.module.css"
+        }
+      }
+  }
+}

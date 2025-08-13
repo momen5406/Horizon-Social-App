@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@import "tailwindcss";
+
+@import "tw-animate-css";
+
+@plugin "daisyui";
+
+@plugin "daisyui/theme" {
+  name: "dark";
+  --color-base-100: var(--color-background-surface);
+}
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --font-headlines: "Poppins";
+  --default-font-family: "Inter";
+
+  --color-primary-orange: #F39C6B;
+  --color-primary-pink: #FF6F91;
+  --color-accent-gold: #FFD166;
+  --color-accent-blue: #3DA9FC;
+  --color-background-main: #0D0F12;
+  --color-background-surface: #15181D;
+  --color-background-hover: #1E2228;
+  --color-text-secondary: #A7AAB0;
+  --color-text-muted: #6E7279;
+  --color-divider: #2A2F36;
+
+  --breakpoint-sm: 33.75rem;
+  --breakpoint-md: 45rem;
+  --breakpoint-lg: 60rem;
+  --breakpoint-xl: 71.25rem;
+  --breakpoint-2xl: 82.5rem;
+}
+
+@layer components {
+  .container {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+.default-input {
+  @apply w-full border-2 border-divider bg-background-main rounded-md focus:outline-none py-2 px-4 text-white;
+}
+
+.primary-gradient {
+  @apply from-primary-orange to-primary-pink;
+}
+
+.secondary-gradient {
+  @apply from-primary-orange to-accent-gold;
+}
